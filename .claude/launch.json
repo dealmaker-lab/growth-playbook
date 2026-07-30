@@ -6,6 +6,24 @@
       "runtimeExecutable": "/opt/homebrew/bin/node",
       "runtimeArgs": ["/opt/homebrew/bin/npx", "next", "dev"],
       "port": 3000
+    },
+    {
+      "name": "appsprize",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd \"/Users/faheemsaiyad/Desktop/Claude Outputs/appsprize-website\" && exec npm run dev -- -p 3245"
+      ],
+      "port": 3245
+    },
+    {
+      "name": "appsamurai-web",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd \"/Users/faheemsaiyad/Desktop/Claude Outputs/appsamurai-web\" && exec npm run dev -- -p 3260"
+      ],
+      "port": 3260
     }
   ]
 }
