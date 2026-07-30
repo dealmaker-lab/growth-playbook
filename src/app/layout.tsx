@@ -73,7 +73,7 @@ const structuredData = {
       '@type': 'Organization',
       name: 'AppSamurai',
       url: 'https://appsamurai.com',
-      logo: 'https://appsamurai.com/logo.png',
+      logo: 'https://appsamurai.com/appsamurai-logo.png',
       sameAs: [
         'https://www.linkedin.com/company/appsamurai/',
         'https://twitter.com/appsamurai',

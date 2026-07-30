@@ -44,7 +44,7 @@ const structuredData = {
     '@type': 'Organization',
     name: 'AppSamurai',
     url: 'https://appsamurai.com',
-    logo: { '@type': 'ImageObject', url: 'https://appsamurai.com/logo.png' },
+    logo: { '@type': 'ImageObject', url: 'https://appsamurai.com/appsamurai-logo.png' },
   },
   datePublished: '2024-06-01',
   dateModified: '2026-06-03',

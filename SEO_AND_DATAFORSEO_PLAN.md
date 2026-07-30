@@ -127,7 +127,7 @@
   "publisher": {
     "@type": "Organization",
     "name": "AppSamurai",
-    "logo": { "@type": "ImageObject", "url": "https://appsamurai.com/logo.png" }
+    "logo": { "@type": "ImageObject", "url": "https://appsamurai.com/appsamurai-logo.png" }
   },
   "datePublished": "2026-01-15",
   "dateModified": "2026-03-28",
@@ -159,7 +159,7 @@
   "@type": "Organization",
   "name": "AppSamurai",
   "url": "https://appsamurai.com",
-  "logo": "https://appsamurai.com/logo.png",
+  "logo": "https://appsamurai.com/appsamurai-logo.png",
   "sameAs": [
     "https://www.linkedin.com/company/appsamurai/",
     "https://twitter.com/appsamurai"
